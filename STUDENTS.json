@@ -1,0 +1,84 @@
+{
+  "Students": [
+    {
+      "id": "2",
+      "name": "Yash",
+      "location": "India",
+      "phone": "123456789",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Yash",
+      "location": "India",
+      "phone": "123456789",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Yash",
+      "location": "India",
+      "phone": "123456789",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Yash",
+      "location": "India",
+      "phone": "123456789",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Yash",
+      "location": "India",
+      "phone": "123456789",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Yash",
+      "location": "India",
+      "phone": "123456789",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Yash",
+      "location": "India",
+      "phone": "123456789",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "c522",
+      "name": "Yash",
+      "location": "India",
+      "phone": "123456789",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    }
+  ]
+}
