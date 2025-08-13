@@ -1,0 +1,12 @@
+{
+  "name": "json-server-app",
+  "version": "1.0.0",
+  "description": "Mock API with JSON Server",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --host 0.0.0.0 --port $PORT --watch STUDENTS.json"
+  },
+  "dependencies": {
+    "json-server": "^0.17.0"
+  }
+}
